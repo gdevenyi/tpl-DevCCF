@@ -1,0 +1,35 @@
+{
+  "Name": "Developmental Mouse Brain Common Coordinate Framework Ontology Atlas (DevCCF v1)",
+  "License": "CC-BY-4.0",
+  "Description": "Age-specific 3D prosomeric developmental mouse brain anatomical parcellations defined across seven stages (E11.5 to P56) using 16-bit DevCCF ontology IDs (75 to 283 active structures per cohort).",
+  "Authors": [
+    "Kronman FN",
+    "Liwang JK",
+    "Betty R",
+    "Vanselow DJ",
+    "Wu YT",
+    "Tustison NJ",
+    "Bhandiwad A",
+    "Manjila SB",
+    "Minteer JA",
+    "Shin D",
+    "Lee CH",
+    "Patil R",
+    "Duda JT",
+    "Xue J",
+    "Lin Y",
+    "Cheng KC",
+    "Puelles L",
+    "Gee JC",
+    "Zhang J",
+    "Ng L",
+    "Kim Y"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41467-024-53254-w",
+    "https://doi.org/10.6084/m9.figshare.26377171.v1",
+    "https://kimlab.io/brain-map/DevCCF/"
+  ],
+  "Species": "Mus musculus",
+  "RRID": "RRID:SCR_025544"
+}

@@ -1,0 +1,98 @@
+index	name	abbreviation	color	parent_index	structure_id_path	ontology_source	admba_acronym	admba_name
+15565	neural plate	NP	#c86a39	15564	/15564/15565/	ADMBA	NP	neural plate
+15576	preoptic alar plate	POA	#a84d10	15569	/15564/15565/15566/15567/15568/15569/15576/	ADMBA	POA	preoptic alar plate
+15623	alar part of terminal hypothalamus	THyA	#a8663a	15622	/15564/15565/15566/15567/15568/15622/15623/	ADMBA	THyA	alar part of terminal hypothalamus
+15666	basal part of terminal hypothalamus	THyB	#86522e	15622	/15564/15565/15566/15567/15568/15622/15666/	ADMBA	THyB	basal part of terminal hypothalamus
+15736	floor of terminal hypothalamus	THyF	#6d4226	15622	/15564/15565/15566/15567/15568/15622/15736/	ADMBA	THyF	floor of terminal hypothalamus
+15753	diagonal part of septum	DgSe	#faa41a	15752	/15564/15565/15566/15567/15738/15739/15750/15751/15752/15753/	ADMBA	DgSe	diagonal part of septum
+15765	pallidal septum	PalSe	#faa41a	15752	/15564/15565/15566/15567/15738/15739/15750/15751/15752/15765/	ADMBA	PalSe	pallidal septum
+15774	striatal septum	StrSe	#faa41a	15752	/15564/15565/15566/15567/15738/15739/15750/15751/15752/15774/	ADMBA	StrSe	striatal septum
+15785	septodiagonal transition area	SeDg	#f37321	15784	/15564/15565/15566/15567/15738/15739/15750/15751/15784/15785/	ADMBA	SeDg	septodiagonal transition area
+15797	septopallidal transition area	SePal	#f37321	15784	/15564/15565/15566/15567/15738/15739/15750/15751/15784/15797/	ADMBA	SePal	septopallidal transition area
+15809	septostriatal transition area (accumbens)	SeStr	#f37321	15784	/15564/15565/15566/15567/15738/15739/15750/15751/15784/15809/	ADMBA	SeStr	septostriatal transition area (accumbens)
+15819	diagonal domain	Dg	#e58724	15818	/15564/15565/15566/15567/15738/15739/15750/15751/15818/15819/	ADMBA	Dg	diagonal domain
+15834	pallidum (globus pallidus complex)	Pal	#e58724	15818	/15564/15565/15566/15567/15738/15739/15750/15751/15818/15834/	ADMBA	Pal	pallidum (globus pallidus complex)
+15851	striatum (corpus striatum)	Str	#e58724	15818	/15564/15565/15566/15567/15738/15739/15750/15751/15818/15851/	ADMBA	Str	striatum (corpus striatum)
+15878	pallidal amygdala	APal	#e6a723	15867	/15564/15565/15566/15567/15738/15739/15750/15751/15867/15878/	ADMBA	APal	pallidal amygdala
+15886	diagonal amygdala	ADg	#e6a723	15867	/15564/15565/15566/15567/15738/15739/15750/15751/15867/15886/	ADMBA	ADg	diagonal amygdala
+16212	alar part of peduncular hypothalamus	PHyA	#df7257	16211	/15564/15565/15566/15567/15738/16211/16212/	ADMBA	PHyA	alar part of peduncular hypothalamus
+16247	basal peduncular hypothalamus	PHyB	#b25b46	16211	/15564/15565/15566/15567/15738/16211/16247/	ADMBA	PHyB	basal peduncular hypothalamus
+16306	floor of peduncular hypothalamus	PHyF	#ab6553	16211	/15564/15565/15566/15567/15738/16211/16306/	ADMBA	PHyF	floor of peduncular hypothalamus
+16311	roof plate of p3	p3R	#fff9c7	16310	/15564/15565/15566/16308/16309/16310/16311/	ADMBA	p3R	roof plate of p3
+16313	alar plate of p3 (alar prethalamus)	p3A	#fff4a4	16310	/15564/15565/15566/16308/16309/16310/16313/	ADMBA	p3A	alar plate of p3 (alar prethalamus)
+16353	basal plate of p3	p3B	#ccc383	16352	/15564/15565/15566/16308/16309/16352/16353/	ADMBA	p3B	basal plate of p3
+16368	floor plate of p3	p3F	#a69f6b	16352	/15564/15565/15566/16308/16309/16352/16368/	ADMBA	p3F	floor plate of p3
+16377	roof plate of p2 (epithalamic roofplate)	p2R	#fef3a8	16376	/15564/15565/15566/16308/16375/16376/16377/	ADMBA	p2R	roof plate of p2 (epithalamic roofplate)
+16382	alar plate of p2 (alar thalamus)	p2A	#ffed64	16376	/15564/15565/15566/16308/16375/16376/16382/	ADMBA	p2A	alar plate of p2 (alar thalamus)
+16487	basal plate of p2	p2B	#ccbe50	16486	/15564/15565/15566/16308/16375/16486/16487/	ADMBA	p2B	basal plate of p2
+16502	floor plate of p2	p2F	#b3a646	16486	/15564/15565/15566/16308/16375/16486/16502/	ADMBA	p2F	floor plate of p2
+16511	roof plate of p1	p1R	#ffeb73	16510	/15564/15565/15566/16308/16509/16510/16511/	ADMBA	p1R	roof plate of p1
+16519	alar plate of p1	p1A	#ffe524	16510	/15564/15565/15566/16308/16509/16510/16519/	ADMBA	p1A	alar plate of p1
+16624	basal plate of p1	p1B	#ccb71d	16623	/15564/15565/15566/16308/16509/16623/16624/	ADMBA	p1B	basal plate of p1
+16641	floor plate of p1	p1F	#b3a019	16623	/15564/15565/15566/16308/16509/16623/16641/	ADMBA	p1F	floor plate of p1
+16652	roof plate of m1	m1R	#89d889	16651	/15564/15565/15566/16649/16650/16651/16652/	ADMBA	m1R	roof plate of m1
+16658	alar plate of m1	m1A	#17b317	16651	/15564/15565/15566/16649/16650/16651/16658/	ADMBA	m1A	alar plate of m1
+16726	basal plate of m1	m1B	#128f12	16725	/15564/15565/15566/16649/16650/16725/16726/	ADMBA	m1B	basal plate of m1
+16742	floor plate of m1	m1F	#378a37	16725	/15564/15565/15566/16649/16650/16725/16742/	ADMBA	m1F	floor plate of m1
+16753	m2 roof	m2R	#93ec93	16752	/15564/15565/15566/16649/16751/16752/16753/	ADMBA	m2R	m2 roof
+16754	m2 alar plate	m2A	#00d100	16752	/15564/15565/15566/16649/16751/16752/16754/	ADMBA	m2A	m2 alar plate
+16791	m2 basal plate	m2B	#00a700	16790	/15564/15565/15566/16649/16751/16790/16791/	ADMBA	m2B	m2 basal plate
+16805	m2 floor plate	m2F	#449f44	16790	/15564/15565/15566/16649/16751/16790/16805/	ADMBA	m2F	m2 floor plate
+16811	r0 roof plate	r0R	#f38bff	16810	/15564/15565/16808/16809/16810/16811/	ADMBA	isR	isthmic roof plate
+16813	r0 alar plate	r0A	#ea37ff	16810	/15564/15565/16808/16809/16810/16813/	ADMBA	isA	isthmic alar plate
+16876	r0 basal plate	r0B	#bb2ccc	16810	/15564/15565/16808/16809/16810/16876/	ADMBA	isB	isthmic basal plate
+16911	r0 floor plate	r0F	#a427b3	16810	/15564/15565/16808/16809/16810/16911/	ADMBA	isF	isthmic floor plate
+16916	r1 roof plate	r1R	#f5b5ff	16915	/15564/15565/16808/16809/16915/16916/	ADMBA	r1R	r1 roof plate
+16919	r1 alar plate	r1A	#ee5dff	16915	/15564/15565/16808/16809/16915/16919/	ADMBA	r1A	r1 alar plate
+16967	r1 basal plate	r1B	#be4acc	16915	/15564/15565/16808/16809/16915/16967/	ADMBA	r1B	r1 basal plate
+17022	r1 floor plate	r1F	#a741b3	16915	/15564/15565/16808/16809/16915/17022/	ADMBA	r1F	r1 floor plate
+17024	r2 roof plate	r2R	#f3a4ff	17023	/15564/15565/16808/17092/17023/17024/	ADMBA	r2R	r2 roof plate
+17025	r2 alar plate	r2A	#ee80ff	17023	/15564/15565/16808/17092/17023/17025/	ADMBA	r2A	r2 alar plate
+17053	r2 basal plate	r2B	#ca6dd9	17023	/15564/15565/16808/17092/17023/17053/	ADMBA	r2B	r2 basal plate
+17091	r2 floor plate	r2F	#a75ab3	17023	/15564/15565/16808/17092/17023/17091/	ADMBA	r2F	r2 floor plate
+17094	r3 roof plate	r3R	#b378ff	17093	/15564/15565/16808/17092/17093/17094/	ADMBA	r3R	r3 roof plate
+17095	r3 alar plate	r3A	#9442ff	17093	/15564/15565/16808/17092/17093/17095/	ADMBA	r3A	r3 alar plate
+17123	r3 basal plate	r3B	#7635cc	17093	/15564/15565/16808/17092/17093/17123/	ADMBA	r3B	r3 basal plate
+17155	r3 floor plate	r3F	#682eb3	17093	/15564/15565/16808/17092/17093/17155/	ADMBA	r3F	r3 floor plate
+17157	r4 roof plate	r4R	#ba90ff	17156	/15564/15565/16808/17092/17156/17157/	ADMBA	r4R	r4 roof plate
+17158	r4 alar plate	r4A	#9e63ff	17156	/15564/15565/16808/17092/17156/17158/	ADMBA	r4A	r4 alar plate
+17182	r4 basal plate	r4B	#7e4fcc	17156	/15564/15565/16808/17092/17156/17182/	ADMBA	r4B	r4 basal plate
+17219	r4 floor plate	r4F	#6f45b3	17156	/15564/15565/16808/17092/17156/17219/	ADMBA	r4F	r4 floor plate
+17222	r5 roof plate	r5R	#70c0ff	17221	/15564/15565/16808/17220/17221/17222/	ADMBA	r5R	r5 roof plate
+17223	r5 alar plate	r5A	#37a7ff	17221	/15564/15565/16808/17220/17221/17223/	ADMBA	r5A	r5 alar plate
+17250	r5 basal plate	r5B	#2c86cc	17221	/15564/15565/16808/17220/17221/17250/	ADMBA	r5B	r5 basal plate
+17289	r5 floor plate	r5F	#2775b3	17221	/15564/15565/16808/17220/17221/17289/	ADMBA	r5F	r5 floor plate
+17291	r6 roof plate	r6R	#8bccff	17290	/15564/15565/16808/17220/17290/17291/	ADMBA	r6R	r6 roof plate
+17292	r6 alar plate	r6A	#5db8ff	17290	/15564/15565/16808/17220/17290/17292/	ADMBA	r6A	r6 alar plate
+17318	r6 basal plate	r6B	#4a93cc	17290	/15564/15565/16808/17220/17290/17318/	ADMBA	r6B	r6 basal plate
+17351	r6 floor plate	r6F	#4181b3	17290	/15564/15565/16808/17220/17290/17351/	ADMBA	r6F	r6 floor plate
+17354	r7 roof plate	r7R	#6ee8d4	17353	/15564/15565/16808/17352/17353/17354/	ADMBA	r7R	r7 roof plate
+17355	r7 alar plate	r7A	#12d9b9	17353	/15564/15565/16808/17352/17353/17355/	ADMBA	r7A	r7 alar plate
+17380	r7 basal plate	r7B	#0eae94	17353	/15564/15565/16808/17352/17353/17380/	ADMBA	r7B	r7 basal plate
+17415	r7 floor plate	r7F	#0d9882	17353	/15564/15565/16808/17352/17353/17415/	ADMBA	r7F	r7 floor plate
+17417	r8 roof plate	r8R	#81e4d1	17416	/15564/15565/16808/17352/17416/17417/	ADMBA	r8R	r8 roof plate
+17418	r8 alar plate	r8A	#4fd9bf	17416	/15564/15565/16808/17352/17416/17418/	ADMBA	r8A	r8 alar plate
+17437	r8 basal plate	r8B	#3fae99	17416	/15564/15565/16808/17352/17416/17437/	ADMBA	r8B	r8 basal plate
+17475	r8 floor plate	r8F	#379886	17416	/15564/15565/16808/17352/17416/17475/	ADMBA	r8F	r8 floor plate
+17477	r9 roof plate	r9R	#aae7d7	17476	/15564/15565/16808/17352/17476/17477/	ADMBA	r9R	r9 roof plate
+17478	r9 alar plate	r9A	#75d9bf	17476	/15564/15565/16808/17352/17476/17478/	ADMBA	r9A	r9 alar plate
+17500	r9 basal plate	r9B	#5eae99	17476	/15564/15565/16808/17352/17476/17500/	ADMBA	r9B	r9 basal plate
+17537	r9 floor plate	r9F	#529886	17476	/15564/15565/16808/17352/17476/17537/	ADMBA	r9F	r9 floor plate
+17539	r10 roof plate	r10R	#abe2ce	17538	/15564/15565/16808/17352/17538/17539/	ADMBA	r10R	r10 roof plate
+17540	r10 alar plate	r10A	#91d9bf	17538	/15564/15565/16808/17352/17538/17540/	ADMBA	r10A	r10 alar plate
+17562	r10 basal plate	r10B	#74ae99	17538	/15564/15565/16808/17352/17538/17562/	ADMBA	r10B	r10 basal plate
+17595	r10 floor plate	r10F	#669886	17538	/15564/15565/16808/17352/17538/17595/	ADMBA	r10F	r10 floor plate
+17597	r11 roof plate	r11R	#cfe9da	17596	/15564/15565/16808/17352/17596/17597/	ADMBA	r11R	r11 roof plate
+17598	r11 alar plate	r11A	#bfd9bf	17596	/15564/15565/16808/17352/17596/17598/	ADMBA	r11A	r11 alar plate
+17620	r11 basal plate	r11B	#89ae99	17596	/15564/15565/16808/17352/17596/17620/	ADMBA	r11B	r11 basal plate
+17650	r11 floor plate	r11F	#789886	17596	/15564/15565/16808/17352/17596/17650/	ADMBA	r11F	r11 floor plate
+17652	SpC roof plate	SpR	#ebe3d5	17651	/15564/15565/17651/17652/	ADMBA	SpR	SpC roof plate
+17653	SpC alar plate	SpA	#ebe3d5	17651	/15564/15565/17651/17653/	ADMBA	SpA	SpC alar plate
+17692	SpC basal plate (anterior horn)	SpB	#d4ccc0	17651	/15564/15565/17651/17692/	ADMBA	SpB	SpC basal plate (anterior horn)
+17734	SpC floor plate	SpF	#d4ccc0	17651	/15564/15565/17651/17734/	ADMBA	SpF	SpC floor plate
+18026	neocortex	NeoCx	#d61837	15903	/15564/15565/15566/15567/15738/15739/15750/15903/18026/	DevCCF	n/a	n/a
+18031	mesocortex	MesoCx	#de5548	15903	/15564/15565/15566/15567/15738/15739/15750/15903/18031/	DevCCF	n/a	n/a
+18036	olfactory cortex	OlfCx	#da4335	18046	/15564/15565/15566/15567/15738/15739/15750/15903/18046/18036/	DevCCF	n/a	n/a
+18041	hippocampal cortex	HCCx	#ff4865	18046	/15564/15565/15566/15567/15738/15739/15750/15903/18046/18041/	DevCCF	n/a	n/a
+18051	pallial amygdala	APall	#e76e3e	15903	/15564/15565/15566/15567/15738/15739/15750/15903/18051/	DevCCF	n/a	n/a
+21558	ventricles, neural plate	ventricles	#c35c2e	15564	/15564/21558/	ADMBA	ventricles	ventricles, neural plate

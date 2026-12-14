@@ -1,0 +1,248 @@
+{
+  "Identifier": "DevCCF",
+  "Name": "Developmental Mouse Brain Common Coordinate Framework (DevCCF v1)",
+  "Description": "Multimodal ex-vivo symmetric MRI templates (T2w, FA, ADC) and 3D developmental neuroanatomical atlases spanning seven embryonic and postnatal C57BL/6J mouse stages (E11.5 to P56).",
+  "Authors": [
+    "Kronman FN",
+    "Liwang JK",
+    "Betty R",
+    "Vanselow DJ",
+    "Wu YT",
+    "Tustison NJ",
+    "Bhandiwad A",
+    "Manjila SB",
+    "Minteer JA",
+    "Shin D",
+    "Lee CH",
+    "Patil R",
+    "Duda JT",
+    "Xue J",
+    "Lin Y",
+    "Cheng KC",
+    "Puelles L",
+    "Gee JC",
+    "Zhang J",
+    "Ng L",
+    "Kim Y"
+  ],
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "License": "CC-BY-4.0",
+  "Species": "Mus musculus",
+  "Version": "1.0",
+  "RRID": "RRID:SCR_025544",
+  "Funding": [
+    "NIH RF1MH12460501",
+    "NIH R01NS108407",
+    "NIH R01MH116176",
+    "NIH R01EB031722"
+  ],
+  "HowToAcknowledge": "Please cite Kronman et al. (2024) Nature Communications 15:9072 and the DevCCFv1 Figshare dataset (https://doi.org/10.6084/m9.figshare.26377171.v1), and acknowledge the BRAIN Initiative Cell Census Network (BICCN) and the Kim Lab.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41467-024-53254-w",
+    "https://doi.org/10.6084/m9.figshare.26377171.v1",
+    "https://doi.org/10.5281/zenodo.12853683",
+    "https://kimlab.io/brain-map/DevCCF/"
+  ],
+  "BIDSVersion": "1.11.0",
+  "TemplateFlowVersion": "2.0.0",
+  "cohort": {
+    "1": {
+      "name": "E11.5 (embryonic day 11.5)",
+      "age": [
+        1.64,
+        1.64
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual",
+      "res": {
+        "1": {
+          "zooms": [
+            0.0315,
+            0.0315,
+            0.0315
+          ],
+          "shape": [
+            198,
+            229,
+            320
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            -10.0485
+          ]
+        }
+      }
+    },
+    "2": {
+      "name": "E13.5 (embryonic day 13.5)",
+      "age": [
+        1.93,
+        1.93
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual",
+      "res": {
+        "1": {
+          "zooms": [
+            0.034,
+            0.034,
+            0.034
+          ],
+          "shape": [
+            223,
+            323,
+            188
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            -6.358
+          ]
+        }
+      }
+    },
+    "3": {
+      "name": "E15.5 (embryonic day 15.5)",
+      "age": [
+        2.21,
+        2.21
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual",
+      "res": {
+        "1": {
+          "zooms": [
+            0.0375,
+            0.0375,
+            0.0375
+          ],
+          "shape": [
+            256,
+            320,
+            220
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            -8.212501
+          ]
+        }
+      }
+    },
+    "4": {
+      "name": "E18.5 (embryonic day 18.5)",
+      "age": [
+        2.64,
+        2.64
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual",
+      "res": {
+        "1": {
+          "zooms": [
+            0.04,
+            0.04,
+            0.04
+          ],
+          "shape": [
+            272,
+            320,
+            256
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            -10.2
+          ]
+        }
+      }
+    },
+    "5": {
+      "name": "P04 (postnatal day 4)",
+      "age": [
+        0.57,
+        0.57
+      ],
+      "units": "weeks",
+      "age_reference": "postnatal",
+      "res": {
+        "1": {
+          "zooms": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "shape": [
+            256,
+            320,
+            224
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            -11.150001
+          ]
+        }
+      }
+    },
+    "6": {
+      "name": "P14 (postnatal day 14)",
+      "age": [
+        2.0,
+        2.0
+      ],
+      "units": "weeks",
+      "age_reference": "postnatal",
+      "res": {
+        "1": {
+          "zooms": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "shape": [
+            256,
+            320,
+            224
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            -11.150001
+          ]
+        }
+      }
+    },
+    "7": {
+      "name": "P56 (postnatal day 56)",
+      "age": [
+        8.0,
+        8.0
+      ],
+      "units": "weeks",
+      "age_reference": "postnatal",
+      "res": {
+        "1": {
+          "zooms": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "shape": [
+            256,
+            360,
+            182
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            -9.05
+          ]
+        }
+      }
+    }
+  }
+}

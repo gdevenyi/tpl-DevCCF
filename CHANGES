@@ -1,0 +1,4 @@
+1.0.0 2026-12-14
+  - Initial TemplateFlow 2.0 staging of DevCCFv1 (CC-BY-4.0) across all 7
+    developmental mouse cohorts (E11.5, E13.5, E15.5, E18.5, P04, P14, P56) with
+    T2w, FA, ADC, brain/head masks, and age-specific atlas-DevCCF parcellations.

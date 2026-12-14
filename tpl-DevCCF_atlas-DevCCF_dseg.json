@@ -1,0 +1,17 @@
+{
+  "parent_index": {
+    "Description": "16-bit DevCCF integer ID (ID16) of the parent structure in the developmental ontology hierarchy."
+  },
+  "structure_id_path": {
+    "Description": "Slash-delimited hierarchical path of 16-bit DevCCF structure IDs from root (15564) to this structure."
+  },
+  "ontology_source": {
+    "Description": "Provenance of the ontology entry (ADMBA or DevCCF modification)."
+  },
+  "admba_acronym": {
+    "Description": "Original Allen Developing Mouse Brain Atlas (ADMBA) acronym prior to DevCCF updates, if applicable."
+  },
+  "admba_name": {
+    "Description": "Original Allen Developing Mouse Brain Atlas (ADMBA) structure name prior to DevCCF updates, if applicable."
+  }
+}
